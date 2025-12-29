@@ -1,0 +1,15 @@
+# Compiled binaries
+tlb_simulator
+tlb_simulator_v2
+tlb_tests
+*.o
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Interview prep material (not part of the project)
+TLB_Interview_Guide.pdf
+TLB_Interview_Guide.html
+*.pdf
